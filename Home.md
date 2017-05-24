@@ -2,4 +2,6 @@
 
 ## List of commands
 
-- "Move Last"
+| Command        | Action |
+| ------------- |-------------|
+| Move Last     | Move to the next list item |
